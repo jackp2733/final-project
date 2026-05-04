@@ -1,0 +1,3 @@
+capital of france,paris
+2+2,4
+largest ocean,pacific
