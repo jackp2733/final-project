@@ -9,7 +9,7 @@ This program is a command line flashcard trainer that adapts to the user’s per
 
 python -m src.flashcards.main
 
-3. Enter a flashcard file when prompted
+3. Enter src/flashcards/cards.txt
 
 # Data Structures Used
 

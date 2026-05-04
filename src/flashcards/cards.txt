@@ -1,3 +1,7 @@
-capital of france,paris
+What is the capital of France?,Paris
 2+2,4
-largest ocean,pacific
+Derivative of x^2,2x
+Integral of 1/x,ln(x)
+Largest planet,Jupiter
+Speed of light (m/s),300000000
+UNH mascot,Wildcat
